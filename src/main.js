@@ -39,7 +39,7 @@ const next = () =>
     button.textContent = "next ->"
     button.addEventListener("click", ()=>{
         answers.innerHTML = ""
-        if (score < 1)
+        if (score < 10)
             start();
         else
         {
