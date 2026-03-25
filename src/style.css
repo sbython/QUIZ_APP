@@ -1,0 +1,21 @@
+@import "tailwindcss";  
+
+
+
+@layer base{
+    p{
+        @apply p-5 my-2 text-shadow-lg/20
+    }
+    h1{
+        font-size: 25px;
+        font-weight: 900;
+    }
+
+}
+@layer components {
+    .btn{
+    @apply block w-full bg-blue-200 rounded-sm hover:bg-blue-400 transition-colors shadow-2xl p-3 my-5 
+
+    }
+
+}
